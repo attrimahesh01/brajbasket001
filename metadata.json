@@ -1,0 +1,6 @@
+{
+  "name": "Brij Basket - Hyperlocal 5km Packaged Essentials Marketplace",
+  "description": "Hyperlocal 5 km packaged food and daily-use essentials delivery marketplace for Mathura, Uttar Pradesh, featuring customer storefront, seller portal, delivery partner interface, and admin controls.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
